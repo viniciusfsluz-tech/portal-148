@@ -152,6 +152,19 @@ const grupos = [
         portugues: "Cantinho da Leitura"
     },
         cor: 8
+    },
+
+    {
+        nome: "The Goats",
+        representante: "Matheus",
+        integrantes: ["Matheus","Gelson"],
+        sites: { geografia: "https://misterteteu-dot.github.io/nelson2/"},
+        LinkGithub: { geografia: "https://github.com/misterteteu-dot/nelson2"},
+        nomesSites: {
+        geografia: "EcoTech",
+
+    },
+        cor: 5
     }
 ];
     
